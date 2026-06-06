@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Enterprise.Logging.API.Controller.LogsController",
+    "Method": "SaveLog",
+    "RelativePath": "api/Logs",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "logEvent",
+        "Type": "Enterprise.Logging.Models.LogEvent",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Enterprise.Logging.API.Controller.LogsController",
+    "Method": "GetAllLogs",
+    "RelativePath": "api/Logs/GetAllLogs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

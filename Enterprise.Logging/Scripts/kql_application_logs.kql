@@ -1,0 +1,25 @@
+.create table ApplicationLogs
+(
+    LogId:string,
+    TimestampUtc:datetime,
+    LogLevel:string,
+    Message:string,
+    EventType:string,
+    SourceApplication:string,
+    SourceModule:string,
+    Environment:string,
+    UserId:string,
+    SessionId:string,
+    CorrelationId:string,
+    RequestId:string,
+    MachineName:string,
+    ThreadId:string,
+    ExceptionMessage:string,
+    StackTrace:string,
+    Metadata:string,
+    DurationMs:long,
+    IsSuccess:bool,
+    PayloadJson:string
+)
+
+.alter table ApplicationLogs policy retention softdelete = 90d recoverability = enabled

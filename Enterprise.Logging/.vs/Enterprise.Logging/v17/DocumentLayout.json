@@ -1,0 +1,314 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A987101B-88A4-47C8-86C4-2ADCA2EB6002}|..\\Enterprise.Logging.API\\Enterprise.Logging.API.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A987101B-88A4-47C8-86C4-2ADCA2EB6002}|..\\Enterprise.Logging.API\\Enterprise.Logging.API.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging.api\\controller\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\abstractions\\ienterpriselogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:abstractions\\ienterpriselogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\abstractions\\ilogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:abstractions\\ilogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\services\\enterpriselogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:services\\enterpriselogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\providers\\mongologprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:providers\\mongologprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\models\\logleveltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:models\\logleveltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\models\\loggingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:models\\loggingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\models\\logevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:models\\logevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\providers\\sqlserverlogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:providers\\sqlserverlogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\providers\\kqllogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:providers\\kqllogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\providers\\clickhouselogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:providers\\clickhouselogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging\\providers\\consolelogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1089B77-FACB-B0D0-E240-D3764A8DFDF2}|Enterprise.Logging.csproj|solutionrelative:providers\\consolelogprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619C60B-246D-409B-AEFE-96E8870E5BE5}|..\\Enterprise.Logging.SampleApp\\Enterprise.Logging.SampleApp.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging.sampleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A987101B-88A4-47C8-86C4-2ADCA2EB6002}|..\\Enterprise.Logging.API\\Enterprise.Logging.API.csproj|c:\\users\\admin\\downloads\\enterprise.logging\\enterprise.logging.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 220,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1652979910:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d4078d1-5951-4ed1-ac0e-0a8099c1cce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 220,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.API\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Enterprise.Logging.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.API\\Program.cs",
+              "RelativeToolTip": "..\\Enterprise.Logging.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T08:11:35.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogLevelType.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Models\\LogLevelType.cs",
+              "RelativeDocumentMoniker": "Models\\LogLevelType.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Models\\LogLevelType.cs",
+              "RelativeToolTip": "Models\\LogLevelType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:39:50.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SqlServerLogProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\SqlServerLogProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\SqlServerLogProvider.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\SqlServerLogProvider.cs",
+              "RelativeToolTip": "Providers\\SqlServerLogProvider.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwD8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:35:55.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConsoleLogProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\ConsoleLogProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\ConsoleLogProvider.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\ConsoleLogProvider.cs",
+              "RelativeToolTip": "Providers\\ConsoleLogProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:35:07.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.SampleApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Enterprise.Logging.SampleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.SampleApp\\Program.cs",
+              "RelativeToolTip": "..\\Enterprise.Logging.SampleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:34:57.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KqlLogProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\KqlLogProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\KqlLogProvider.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\KqlLogProvider.cs",
+              "RelativeToolTip": "Providers\\KqlLogProvider.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:34:10.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClickHouseLogProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\ClickHouseLogProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\ClickHouseLogProvider.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\ClickHouseLogProvider.cs",
+              "RelativeToolTip": "Providers\\ClickHouseLogProvider.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwD4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:34:05.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ILogProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Abstractions\\ILogProvider.cs",
+              "RelativeDocumentMoniker": "Abstractions\\ILogProvider.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Abstractions\\ILogProvider.cs",
+              "RelativeToolTip": "Abstractions\\ILogProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:13:21.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LogEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Models\\LogEvent.cs",
+              "RelativeDocumentMoniker": "Models\\LogEvent.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Models\\LogEvent.cs",
+              "RelativeToolTip": "Models\\LogEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:12:27.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.API\\Controller\\LogsController.cs",
+              "RelativeDocumentMoniker": "..\\Enterprise.Logging.API\\Controller\\LogsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.API\\Controller\\LogsController.cs",
+              "RelativeToolTip": "..\\Enterprise.Logging.API\\Controller\\LogsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:53:20.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MongoLogProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\MongoLogProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\MongoLogProvider.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Providers\\MongoLogProvider.cs",
+              "RelativeToolTip": "Providers\\MongoLogProvider.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAnwDIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:05:37.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEnterpriseLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Abstractions\\IEnterpriseLogger.cs",
+              "RelativeDocumentMoniker": "Abstractions\\IEnterpriseLogger.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Abstractions\\IEnterpriseLogger.cs",
+              "RelativeToolTip": "Abstractions\\IEnterpriseLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAC6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:04:55.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoggingOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Models\\LoggingOptions.cs",
+              "RelativeDocumentMoniker": "Models\\LoggingOptions.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Models\\LoggingOptions.cs",
+              "RelativeToolTip": "Models\\LoggingOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:01:34.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnterpriseLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Services\\EnterpriseLogger.cs",
+              "RelativeDocumentMoniker": "Services\\EnterpriseLogger.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging\\Services\\EnterpriseLogger.cs",
+              "RelativeToolTip": "Services\\EnterpriseLogger.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowEYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:55:28.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.API\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\Enterprise.Logging.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Enterprise.Logging\\Enterprise.Logging.API\\appsettings.json",
+              "RelativeToolTip": "..\\Enterprise.Logging.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-23T12:32:09.267Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

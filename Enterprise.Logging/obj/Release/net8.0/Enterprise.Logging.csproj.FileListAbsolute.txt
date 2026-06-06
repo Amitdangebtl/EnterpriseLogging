@@ -1,0 +1,12 @@
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\bin\Release\net8.0\Enterprise.Logging.deps.json
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\bin\Release\net8.0\Enterprise.Logging.dll
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\bin\Release\net8.0\Enterprise.Logging.pdb
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\Enterprise.Logging.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\Enterprise.Logging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\Enterprise.Logging.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\Enterprise.Logging.AssemblyInfo.cs
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\Enterprise.Logging.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\Enterprise.Logging.dll
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\refint\Enterprise.Logging.dll
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\Enterprise.Logging.pdb
+C:\Users\Admin\Downloads\Enterprise.Logging\Enterprise.Logging\obj\Release\net8.0\ref\Enterprise.Logging.dll

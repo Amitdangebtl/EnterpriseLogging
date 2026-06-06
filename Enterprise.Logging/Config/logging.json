@@ -1,0 +1,37 @@
+{
+  "Logging": {
+    "Provider": "Console",
+    "EnableLogging": true,
+    "EnabledLevels": [
+      "Information",
+      "Warning",
+      "Event",
+      "Error",
+      "Critical"
+    ],
+    "Providers": {
+      "KQL": {
+        "ClusterUrl": "https://yourcluster.kusto.windows.net",
+        "Database": "LoggingDB",
+        "Table": "ApplicationLogs",
+        "ManagedIdentity": true
+      },
+      "MongoDB": {
+        "ConnectionString": "mongodb://localhost:27017",
+        "Database": "EnterpriseLogging",
+        "Collection": "ApplicationLogs"
+      },
+      "SQLServer": {
+        "ConnectionString": "Server=.;Database=Logging;Trusted_Connection=True;TrustServerCertificate=True;",
+        "Table": "ApplicationLogs"
+      },
+      "ClickHouse": {
+        "HttpUrl": "http://localhost:8123",
+        "Database": "logging",
+        "Table": "application_logs",
+        "Username": "default",
+        "Password": ""
+      }
+    }
+  }
+}
